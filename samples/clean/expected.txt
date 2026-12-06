@@ -1,0 +1,18 @@
+c1 sec31 ok info: 27.80
+c1 taf ok info: 8.30
+c2 sec31 ok info: 0.56
+c2 taf ok info: 0.17
+c3 sec31 ok info: 20.60
+c3 taf ok info: 9.79
+c4 sec31 ok info: 0.10
+c4 taf ok info: 0.00
+c5 sec31 ok info: 0.00
+c5 taf ok info: 0.03
+c6 sec31 exempt info: expected 0.00; index_option sales are exempt (17 CFR 240.31(a)(11))
+c6 taf not-modelled info: TAF for index_option sales is not modelled
+c8 sec31 ok info: 0.00
+c8 sec31 charge-date-sensitive warn: trade date 2026-04-02 and settle date 2026-04-06 fall in different Section 31 eras
+c8 taf ok info: 0.02
+c9 sec31 ok info: 0.10
+c9 sec31 beyond-table warn: 2027-01-05 is after 2026-12-01; rate may have changed
+c9 taf ok info: 0.02

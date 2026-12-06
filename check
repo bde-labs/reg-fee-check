@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m reg_fee_check samples/clean/fills.csv | diff -u samples/clean/expected.txt -
+set +e
+python3 -B -m reg_fee_check samples/bad/fills.csv > /dev/null
+rc=$?
+set -e
+test "$rc" -eq 1
+echo "reg-fee-check: all checks passed"

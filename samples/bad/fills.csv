@@ -1,0 +1,12 @@
+fill_id,trade_date,settle_date,side,kind,qty,price,stated_sec31,stated_taf
+b1,2026-03-10,,sell,equity,100,50.00,0.14,0.02
+b2,2026-04-06,,sell,equity,100000,10.00,87.00,9.79
+b3,2026-04-06,,sell,equity,100000,10.00,20.60,8.30
+b4,2026-11-10,,sell,equity,100,50.00,0.10,0.02
+b5,2026-04-06,,sell,equity,100,50.00,0.25,0.05
+b6,2026-04-06,,buy,equity,100,50.00,0.10,0.02
+b7,2026-04-06,,sell,bond,10,1000.00,0.21,
+b8,2026-04-06,2026-04-02,sell,equity,100,50.00,,
+b9,2023-09-29,,sell,equity,100,50.00,,
+b10,2029-01-03,,sell,equity,100,50.00,,
+b11,2026-04-06,,sell,riskless,100,50.00,,
