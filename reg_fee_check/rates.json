@@ -1,0 +1,16 @@
+{
+  "snapshot": "2026-12-01",
+  "sec31": [
+    {"start": "2023-10-01", "end": "2024-05-21", "per_million": "8.00", "source": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2024-2", "as_of": "2026-12-01"},
+    {"start": "2024-05-22", "end": "2025-05-13", "per_million": "27.80", "source": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2025-2", "as_of": "2026-12-01"},
+    {"start": "2025-05-14", "end": "2026-04-03", "per_million": "0.00", "source": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2", "as_of": "2026-12-01"},
+    {"start": "2026-04-04", "end": null, "per_million": "20.60", "source": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2", "as_of": "2026-12-01"}
+  ],
+  "taf": [
+    {"start": "2024-01-01", "end": "2025-12-31", "equity_per_share": "0.000166", "equity_max": "8.30", "option_per_contract": "0.00279", "source": "https://www.finra.org/rules-guidance/rulebooks/corporate-organization/section-1-member-regulatory-fees", "as_of": "2026-12-01"},
+    {"start": "2026-01-01", "end": "2026-09-30", "equity_per_share": "0.000195", "equity_max": "9.79", "option_per_contract": "0.00329", "source": "https://www.finra.org/rules-guidance/rule-filings/sr-finra-2024-019/fee-adjustment-schedule", "as_of": "2026-12-01"},
+    {"start": "2026-10-01", "end": "2026-12-31", "equity_per_share": "0.00", "equity_max": "0.00", "option_per_contract": "0.00", "source": "https://www.finra.org/sites/default/files/2026-09/SR-FINRA-2026-021.pdf", "as_of": "2026-12-01"},
+    {"start": "2027-01-01", "end": "2028-12-31", "equity_per_share": "0.000195", "equity_max": "9.79", "option_per_contract": "0.00329", "source": "https://www.finra.org/sites/default/files/2026-09/SR-FINRA-2026-020.pdf", "as_of": "2026-12-01"}
+  ],
+  "section6b": {"per_million": "87.00", "source": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2027-1", "as_of": "2026-12-01"}
+}

@@ -1,0 +1,27 @@
+b1 sec31 stale-rate error: expected 0.00 vs stated 0.14; matches the $27.80 per million rate in force 2024-05-22 to 2025-05-13
+b1 taf ok info: 0.02
+b2 sec31 sec31-mismatch error: expected 20.60 vs stated 87.00
+b2 sec31 section6b-rate warn: $87.00 per million is the fiscal 2027 Section 6(b) filing fee rate, not a Section 31 rate
+b2 taf ok info: 9.79
+b3 sec31 ok info: 20.60
+b3 taf stale-rate error: expected 9.79 vs stated 8.30; matches the $0.000166 per share (max $8.30) rate in force 2024-01-01 to 2025-12-31
+b4 sec31 ok info: 0.10
+b4 taf stale-rate error: expected 0.00 vs stated 0.02; matches the $0.000166 per share (max $8.30) rate in force 2024-01-01 to 2025-12-31; the $0.000195 per share (max $9.79) rate in force 2026-01-01 to 2026-09-30; the $0.000195 per share (max $9.79) rate in force 2027-01-01 to 2028-12-31
+b5 sec31 sec31-mismatch error: expected 0.10 vs stated 0.25
+b5 taf taf-mismatch error: expected 0.02 vs stated 0.05
+b6 sec31 fee-on-buy error: stated 0.10 on a buy
+b6 taf fee-on-buy error: stated 0.02 on a buy
+b7 sec31 exempt-charged error: expected 0.00 vs stated 0.21; bond sales are exempt (17 CFR 240.31(a)(11))
+b7 taf not-modelled info: TAF for bond sales is not modelled
+b8 fill settle-before-trade error: settle date 2026-04-02 is before trade date 2026-04-06
+b8 sec31 expected info: 0.10
+b8 sec31 charge-date-sensitive warn: trade date 2026-04-06 and settle date 2026-04-02 fall in different Section 31 eras
+b8 taf expected info: 0.02
+b9 sec31 before-table error: 2023-09-29 is before the first sec31 row (2023-10-01)
+b9 taf before-table error: 2023-09-29 is before the first taf row (2024-01-01)
+b10 sec31 expected info: 0.10
+b10 sec31 beyond-table warn: 2029-01-03 is after 2026-12-01; rate may have changed
+b10 taf expected info: 0.02
+b10 taf beyond-table warn: 2029-01-03 is after 2028-12-31; rate may have changed
+b11 sec31 exempt info: expected 0.00; riskless sales are exempt (17 CFR 240.31(a)(11))
+b11 taf not-modelled info: TAF for riskless sales is not modelled
